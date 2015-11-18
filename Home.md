@@ -6,9 +6,10 @@ This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-i
 
 ## Further examples
 
-- [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html)
-- [Type I error and Power Rates](http://philchalmers.github.io/SimDesign/html/02-TypeI_and_Power_simulation.html)
-- [Parameter Recovery](http://philchalmers.github.io/SimDesign/html/03-Parameter_recovery_simulation.html)
-- [Recovering Secondary Estimates](http://philchalmers.github.io/SimDesign/html/04-Auxillary_parameter_recovery.html)
+- [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) - Introduction to how to use the error-catching functions in **SimDesign**.
+- [Power Curve Plot](http://philchalmers.github.io/SimDesign/html/06-Build_a_power-curve.html) - Simple example of how to build empirical power-curve plots.
+- [Type I error and Power Rates](http://philchalmers.github.io/SimDesign/html/02-TypeI_and_Power_simulation.html) - Example of how to construct a more realistic Type I error and power analysis simulation. Compares the Welch and Independent t-test when model assumptions are violated.
+- [Parameter Recovery](http://philchalmers.github.io/SimDesign/html/03-Parameter_recovery_simulation.html) - Realistic example of how to compare parameter estimates using different estimators. Compares the **mirt** and **lavaan** approaches to item factor analysis and how effectively item parameters are recovered.
+- [Recovering Secondary Estimates](http://philchalmers.github.io/SimDesign/html/04-Auxillary_parameter_recovery.html) - Example of how to use **SimDesign** to compute secondary estimates that are of interest (e.g., factor scores and latent trait values). Uses the **mirt** package, particularly the `fscores()` function.
 
 If you have further examples you would like to share, please feel free to contact me at  `rphilip.chalmers@gmail.com` and I'll add the files to the appropriate locations on Github. 
