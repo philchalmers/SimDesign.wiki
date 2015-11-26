@@ -4,9 +4,10 @@ Welcome to the SimDesign wiki!
 
 This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started. 
 
+As well, it is helpful to read the [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) example to understand how **SimDesign** manages and tracks errors during simulations.
+
 ## Further examples
 
-- [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) - Introduction to how to use the error-catching functions in **SimDesign**.
 - [Power Curve Plot](http://philchalmers.github.io/SimDesign/html/06-Build_a_power-curve.html) - Simple example of how to build empirical power-curve plots.
 - [Type I error and Power Rates](http://philchalmers.github.io/SimDesign/html/02-TypeI_and_Power_simulation.html) - Example of how to construct a more realistic Type I error and power analysis simulation. Compares the Welch and Independent t-test when model assumptions are violated.
 - [Parameter Recovery](http://philchalmers.github.io/SimDesign/html/03-Parameter_recovery_simulation.html) - Realistic example of how to compare parameter estimates using different estimators. Compares the **mirt** and **lavaan** approaches to item factor analysis and how effectively item parameters are recovered.
