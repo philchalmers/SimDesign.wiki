@@ -1,8 +1,8 @@
-Welcome to the SimDesign wiki!
+Welcome to the `SimDesign` wiki!
 
 # Introduction 
 
-This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started. 
+This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started, while this [presentation file](http://philchalmers.github.io/SimDesign/pres.pdf) provides an introduction to Monte Carlo methods and general inspiration for the `SimDesign` package. 
 
 As well, it is helpful to read the [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) example to understand how **SimDesign** manages and tracks errors during simulations.
 
