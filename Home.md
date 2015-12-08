@@ -6,7 +6,7 @@ This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-i
 
 As well, it is helpful to read the [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) example to understand how **SimDesign** manages and tracks errors during simulations, and the [exporting objects and functions](http://philchalmers.github.io/SimDesign/html/09-Fixed_obj_fun.html) example to see how to properly include larger user-defined functions and objects (required when running the simulations in parallel). 
 
-Finally, for a demonstration of how **SimDesign** saves various simulation results/saves and resumes the state of the simulation after crashes or power outages please refer to [this video](https://vimeo.com/148092551).
+Finally, for a demonstration of how **SimDesign** saves various simulation results/saves and resumes the state of the simulation after crashes or power outages please refer to [this video](https://vimeo.com/148092551) and the associated package documentation.
 
 ## Further examples
 
