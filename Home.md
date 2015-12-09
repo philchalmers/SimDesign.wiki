@@ -4,7 +4,7 @@ Welcome to the **SimDesign** wiki!
 
 This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started (with an associated [video file](https://vimeo.com/148043415)), while this [presentation file](http://philchalmers.github.io/SimDesign/pres.pdf) provides an introduction to Monte Carlo methods and general inspiration for the **SimDesign** package. 
 
-As well, it is helpful to read the [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) example to understand how **SimDesign** manages and tracks errors during simulations, and the [exporting objects and functions](http://philchalmers.github.io/SimDesign/html/09-Fixed_obj_fun.html) example to see how to properly include larger user-defined functions and objects (required when running the simulations in parallel). 
+As well, it is helpful to read the [Catching Errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) example to understand how **SimDesign** manages and tracks errors during simulations, and the [exporting objects](http://philchalmers.github.io/SimDesign/html/09-Fixed_obj_fun.html) example to see how to properly include larger and more convenient user-defined objects (required when running the simulations in parallel). 
 
 Finally, for a demonstration of how **SimDesign** saves various simulation results/saves and resumes the state of the simulation after crashes or power outages please refer to [this video](https://vimeo.com/148092551) and the associated package documentation.
 
