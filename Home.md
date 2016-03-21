@@ -17,4 +17,10 @@ Finally, for a demonstration of how **SimDesign** saves various simulation resul
 - [Coverage](http://philchalmers.github.io/SimDesign/html/07-Coverage.html) - Simple example of how determine the coverage of an estimator. Example demonstrates the coverage of the t and z-distributions when recovering a population mean.
 - [Missing Data](http://philchalmers.github.io/SimDesign/html/08-missing_data.html) - Example with MCAR and MNAR missing data mechanisms when recovering correlation coefficients. 
 
+## Into the wild
+
+Example code for simulations which have been previously been published or are visible elsewhere.
+
+- Simulation code based on the article: "Brown, M. B. and Forsythe, A. B. (1974). Robust tests for the equality of variances. *Journal of the American Statistical Association, 69*(346), 364--367." [These files](http://philchalmers.github.io/SimDesign/extras/BF-sim/BF-sim.zip) organize all the simulation design conditions by row (where not applicable combinations are omitted), while [these files](http://philchalmers.github.io/SimDesign/extras/BF-sim-alternative/BF-sim-alternative.zip) demonstrate a similar strategy except that the distribution information is generated within each condition where applicable (returning NA or NULL results in situations where the analyses/data should not be constructed).
+
 If you have further examples you would like to share, please feel free to contact me at  `rphilip.chalmers@gmail.com` and I'll add the files to the appropriate locations on Github. 
