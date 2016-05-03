@@ -18,6 +18,7 @@ As well, it is helpful to read:
 - [Recovering Secondary Estimates](http://philchalmers.github.io/SimDesign/html/04-Auxillary_parameter_recovery.html) - Example of how to use **SimDesign** to compute secondary estimates that are of interest (e.g., factor scores and latent trait values). Uses the **mirt** package, particularly the `fscores()` function.
 - [Coverage](http://philchalmers.github.io/SimDesign/html/07-Coverage.html) - Simple example of how determine the coverage of an estimator. Example demonstrates the coverage of the t and z-distributions when recovering a population mean.
 - [Missing Data](http://philchalmers.github.io/SimDesign/html/08-missing_data.html) - Example with MCAR and MNAR missing data mechanisms when recovering correlation coefficients. 
+- [Parametric Bootstrap](http://philchalmers.github.io/SimDesign/html/11-Parametric-boostrap.html) - Example showing how to use the **SimDesign** package as a Monte Carlo generation workhorse for parametric bootstrap functions. 
 
 ## Into the wild
 
