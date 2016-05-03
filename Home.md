@@ -7,7 +7,7 @@ This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-i
 As well, it is helpful to read:
  
 - [Catching errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) to understand how **SimDesign** manages and tracks errors during simulations, 
-- [Saving simulation results and state](http://philchalmers.github.io/SimDesign/html/10-Saving-results.html) to understand how **SimDesign* tracks and recovers the state of the simulation and saves results to the hard-drive, and, if necessary, 
+- [Saving simulation results and state](http://philchalmers.github.io/SimDesign/html/10-Saving-results.html) to understand how **SimDesign** tracks and recovers the state of the simulation and saves results to the hard-drive, and, if necessary, 
 - [Exporting local objects](http://philchalmers.github.io/SimDesign/html/09-Fixed_obj_fun.html) to see how to properly include larger and more convenient locally-defined objects when running the simulations in parallel (i.e., over multiple local cores with the `parallel` package, networks set up with IP addresses, and over larger MPI grids). 
 
 ## Simulation Examples with `SimDesign`
