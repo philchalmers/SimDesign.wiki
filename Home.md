@@ -10,7 +10,7 @@ As well, it is helpful to read:
 - [Saving simulation results and state](http://philchalmers.github.io/SimDesign/html/10-Saving-results.html) to understand how **SimDesign* tracks and recovers the state of the simulation and saves results to the hard-drive, and, if necessary, 
 - [Exporting local objects](http://philchalmers.github.io/SimDesign/html/09-Fixed_obj_fun.html) to see how to properly include larger and more convenient locally-defined objects when running the simulations in parallel (i.e., over multiple local cores with the `parallel` package, networks set up with IP addresses, and over larger MPI grids). 
 
-## Further examples
+## Simulation Examples with `SimDesign`
 
 - [Power Curve Plot](http://philchalmers.github.io/SimDesign/html/06-Build_a_power-curve.html) - Simple example of how to build empirical power-curve plots.
 - [Type I error and Power Rates](http://philchalmers.github.io/SimDesign/html/02-TypeI_and_Power_simulation.html) - Example of how to construct a more realistic Type I error and power analysis simulation. Compares the Welch and Independent t-test when model assumptions are violated.
