@@ -2,7 +2,7 @@ Welcome to the **SimDesign** wiki!
 
 # Introduction 
 
-This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started, while this [presentation file](http://philchalmers.github.io/SimDesign/pres.pdf) provides an introduction to Monte Carlo methods and general inspiration for the **SimDesign** package. 
+This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started, while this [presentation file](http://philchalmers.github.io/SimDesign/pres.pdf) provides an introduction to Monte Carlo methods and general inspiration for the **SimDesign** package. For a more in depth description of the package and its use in simulations and teaching, see [Sigal, M. J. & Chalmers, R. P. (2016). Play It Again: Teaching Statistics with Monte Carlo Simulation. Journal of Statistics Education, 24, 136-156.](http://amstat.tandfonline.com/doi/abs/10.1080/10691898.2016.1246953#.WOE4PfHyDCI)
 
 As well, it is helpful to read:
  
