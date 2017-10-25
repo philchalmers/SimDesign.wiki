@@ -1,6 +1,6 @@
 # Introduction 
 
-Welcome to the `SimDesign` wiki! This exists to collect for users to add their own example Monte Carlo simulations, potentially linking to published articles which have used `SimDesign`. As well, some additional examples have been included to highlight different types of simulation experiments. 
+Welcome to the `SimDesign` wiki! This exists to collect for users to add their own example Monte Carlo simulations, potentially linking to published articles which have used `SimDesign`. As well, some additional examples have been included to highlight different types of simulation experiments, and contains a previous [presentation file relating to the details of simulations and SimDesign](http://philchalmers.github.io/SimDesign/pres.pdf). 
 
 If you are interested in a more in depth description of the package and its use in simulations and teaching, see [Sigal, M. J. & Chalmers, R. P. (2016). Play It Again: Teaching Statistics with Monte Carlo Simulation. Journal of Statistics Education, 24, 136-156.](http://amstat.tandfonline.com/doi/abs/10.1080/10691898.2016.1246953#.WOE4PfHyDCI)
 
