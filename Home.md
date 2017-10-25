@@ -1,14 +1,8 @@
-Welcome to the **SimDesign** wiki!
-
 # Introduction 
 
-This [HTML document](http://philchalmers.github.io/SimDesign/html/01-SimDesign-intro.html) contains an introduction to the package and how to get started, while this [presentation file](http://philchalmers.github.io/SimDesign/pres.pdf) provides an introduction to Monte Carlo methods and general inspiration for the **SimDesign** package. For a more in depth description of the package and its use in simulations and teaching, see [Sigal, M. J. & Chalmers, R. P. (2016). Play It Again: Teaching Statistics with Monte Carlo Simulation. Journal of Statistics Education, 24, 136-156.](http://amstat.tandfonline.com/doi/abs/10.1080/10691898.2016.1246953#.WOE4PfHyDCI)
+Welcome to the `SimDesign` wiki! This exists to collect for users to add their own example Monte Carlo simulations, potentially linking to published articles which have used `SimDesign`. As well, some additional examples have been included to highlight different types of simulation experiments. 
 
-As well, it is helpful to read:
- 
-- [Catching errors](http://philchalmers.github.io/SimDesign/html/05-Catch_errors.html) to understand how **SimDesign** manages and tracks errors and warning messages during simulations, 
-- [Saving simulation results and state](http://philchalmers.github.io/SimDesign/html/10-Saving-results.html) to understand how **SimDesign** tracks and recovers the state of the simulation and saves results to the hard-drive, and, if necessary, 
-- [Exporting local objects](http://philchalmers.github.io/SimDesign/html/09-Fixed_obj_fun.html) to see how to properly include larger and more convenient locally-defined objects when running the simulations in parallel (i.e., over multiple local cores with the `parallel` package, networks set up with IP addresses, and over larger MPI grids). 
+If you are interested in a more in depth description of the package and its use in simulations and teaching, see [Sigal, M. J. & Chalmers, R. P. (2016). Play It Again: Teaching Statistics with Monte Carlo Simulation. Journal of Statistics Education, 24, 136-156.](http://amstat.tandfonline.com/doi/abs/10.1080/10691898.2016.1246953#.WOE4PfHyDCI)
 
 ## Simulation Examples with `SimDesign`
 
