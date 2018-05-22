@@ -14,6 +14,7 @@ If you are interested in a more in depth description of the package and its use 
 - [Coverage](http://philchalmers.github.io/SimDesign/html/07-Coverage.html) - Simple example of how determine the coverage of an estimator. Example demonstrates the coverage of the t and z-distributions when recovering a population mean.
 - [Missing Data](http://philchalmers.github.io/SimDesign/html/08-missing_data.html) - Example with MCAR and MNAR missing data mechanisms when recovering correlation coefficients. 
 - [Parametric Bootstrap](http://philchalmers.github.io/SimDesign/html/11-Parametric-bootstrap.html) - Example showing how to use the **SimDesign** package as a Monte Carlo generation workhorse for parametric bootstrap functions. 
+- [Calling External Binary Programs](http://philchalmers.github.io/SimDesign/html/14-Calling_external_programs.html) - Example demonstrating how to utilise Mplus within the `SimDesign` framework using both single and multi-core estimation strategies. 
 
 ## Into the wild
 
