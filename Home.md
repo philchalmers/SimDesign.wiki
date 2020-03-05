@@ -31,7 +31,7 @@ Example code for simulations which have been previously been published or are vi
 
 The article written by `Hallgren, Kevin A. (2013) “Conducting Simulation Studies in the R Programming Environment.” Tutorials in Quantitative Methods for Psychology, 9 (2). NIH Public Access: 43.` explained how to run Monte Carlo simulations in R, but unfortunately introduced the topic using the `for` loop strategy. So, I decided to compare the code to `SimDesign`'s. 
 
-- [The result](http://philchalmers.github.io/SimDesign/html/12-What_not_2_do.html) was that, when written in `SimDesign`'s framework, the code was not only cleaner and easier to read, manipulate, and manage, but actually ran about 2-6x faster on a single core (2x faster on a computer with 24GB of RAM, 6x faster on Linux a computer with only 8GB of RAM). Oddly enough, it also demonstrated some of the pitfalls discussed by Sigal and Chalmers (2016) very nicely, and therefore serves as another good comparison between the coding approaches.
+- [The result](http://philchalmers.github.io/SimDesign/html/12-What_not_2_do.html) was that, when written in `SimDesign`'s framework, the code was not only cleaner and easier to read, manipulate, and manage, but actually ran about 2-6x faster on a single core (2x faster on a computer with 24GB of RAM, 6x faster on a Linux computer with only 8GB of RAM). Oddly enough, it also demonstrated some of the pitfalls discussed by Sigal and Chalmers (2016) very nicely, and therefore serves as another good comparison between the coding approaches.
 
 ## Contacting information
 
