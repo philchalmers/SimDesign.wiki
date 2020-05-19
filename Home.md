@@ -27,7 +27,7 @@ Example code for simulations which have been previously been published or are vi
 - *Flora, D. B. & Curran, P. J. (2004). An Empirical Evaluation of Alternative Methods of Estimation for Confirmatory Factor Analysis With Ordinal Data. Psychological Methods, 9, 466-491*
    - This simulation demonstrates an important result for item factor analysis using a limited information estimation method commonly available in SEM software when the model is slightly mis-specified. Specifically, this study investigated the effects of generating non-normal latent traits and how robust these limited information estimators are to this violation. [This is the main simulation code](http://philchalmers.github.io/SimDesign/extras/FloraCurran2004/FloraCurran2004.R) using `SimDesign`, while [this file](http://philchalmers.github.io/SimDesign/extras/FloraCurran2004/FloraCurran2004-functions.R) contains the helper functions for generating syntax with `lavaan`. The final simulation results are available in [this .rds file](http://philchalmers.github.io/SimDesign/extras/FloraCurran2004/FloraCurran2004.rds) 
 
-### For-loop issues
+## For-loop issues
 
 The article written by `Hallgren, Kevin A. (2013) “Conducting Simulation Studies in the R Programming Environment.” Tutorials in Quantitative Methods for Psychology, 9 (2). NIH Public Access: 43.` explained how to run Monte Carlo simulations in R, but unfortunately introduced the topic using the `for` loop strategy. So, I decided to compare the code to `SimDesign`'s. 
 
