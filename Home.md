@@ -15,6 +15,7 @@ If you are interested in a more in-depth description of the package and its use 
 - [Missing Data](http://philchalmers.github.io/SimDesign/html/08-missing_data.html) - Example with MCAR and MNAR missing data mechanisms when recovering correlation coefficients. 
 - [Parametric Bootstrap](http://philchalmers.github.io/SimDesign/html/11-Parametric-bootstrap.html) - Example showing how to use the **SimDesign** package as a Monte Carlo generation workhorse for parametric bootstrap functions. 
 - [Calling External Binary Programs](http://philchalmers.github.io/SimDesign/html/14-Calling_external_programs.html) - Example demonstrating how to utilize Mplus within the `SimDesign` framework using both single and multi-core estimation strategies. 
+- [Simulation Analyses Using Compiled Stan MCMC Code](http://philchalmers.github.io/SimDesign/html/15-Using_precompiled_binaries.html) - Example using [Stan's]() Hamiltonian MCMC to demonstrate how to use multiple compiled Stan files in a Monte Carlo simulation (executed using parallel processing). 
 
 ## Into the wild
 
