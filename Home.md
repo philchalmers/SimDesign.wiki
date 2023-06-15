@@ -16,7 +16,8 @@ If you are interested in a more in-depth description of the package and its use 
 - [Power Rates with Unreliable Measurements](http://philchalmers.github.io/SimDesign/html/unreliable.html) - Example with using paired and independent samples t-tests with unreliable measurements via simple classical test theory results. 
 - [Parametric Bootstrap](http://philchalmers.github.io/SimDesign/html/11-Parametric-bootstrap.html) - Example showing how to use the **SimDesign** package as a Monte Carlo generation workhorse for parametric bootstrap functions. 
 - [Calling External Binary Programs](http://philchalmers.github.io/SimDesign/html/14-Calling_external_programs.html) - Example demonstrating how to utilize Mplus within the `SimDesign` framework using both single and multi-core estimation strategies. 
-- [Simulation Analyses Using Compiled Stan MCMC Code](http://philchalmers.github.io/SimDesign/html/15-Using_precompiled_binaries.html) - Example using [Stan's](https://mc-stan.org/) Hamiltonian MCMC to demonstrate how to use multiple compiled Stan files in a Monte Carlo simulation (executed using parallel processing). 
+- [Simulation Analyses Using Compiled Stan MCMC Code](http://philchalmers.github.io/SimDesign/html/15-Using_precompiled_binaries.html) - Example using [Stan's](https://mc-stan.org/) Hamiltonian MCMC to demonstrate how to use multiple compiled Stan files in a Monte Carlo simulation (executed using parallel processing).
+- [Fractional factorial designs](http://philchalmers.github.io/SimDesign/html/16-Fractional_factorial_detection.html) - Example demonstrating how to detect/screen factors that may influence a given outcome variable using fractional factorial designs instead of fully-crossed designs.  
 
 ## Into the wild
 
