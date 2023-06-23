@@ -35,7 +35,7 @@ Example code for simulations which have been previously been published or are vi
    - [This simulation](http://philchalmers.github.io/SimDesign/html/Raju1995.html) reflects a specific adaption of the Raju et al. (1995) simulation study, but actually performs the replication experiment rather than analyzing particular instances of generated data. It also uses a few modifications, such as estimating the IRT parameters with MML estimation rather than MMAP (with BILOG-MG's defaults). Overall, the results from the simulation were less convincing about the statistical properties of the two-step DFIT statistics, which is in agreement with what Chalmers conjectured in [this article](https://link.springer.com/article/10.1007/s11336-018-9626-9). 
 - *Hu, L. & Bentler, P. M. (1999). Cutoff criteria for fit indices in covariance structure analysis: Conventional criteria versus new alternatives 
 Structural Equation Modeling, 6, 1-31*
-   - [This simulation](http://philchalmers.github.io/SimDesign/html/HuBentler1999.html) presents a re-analysis of Hu and Bentler's (1999) simulation regarding fit statistics in structural equation models under misspecifications. 
+   - [This simulation](http://philchalmers.github.io/SimDesign/html/HuBentler1999.html) presents a re-analysis of Hu and Bentler's (1999) simulation regarding fit statistics in structural equation models under misspecifications. The code also demonstrates why the `save_results` or `store_results` flags are useful when post-summarizations via `reSummarise()` are likely required (e.g., for investigating different rules-of-thumb cut-offs given the simulated information). 
 
 
 
