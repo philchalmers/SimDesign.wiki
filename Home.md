@@ -45,3 +45,15 @@ Structural Equation Modeling, 6, 1-31*
 The article written by `Hallgren, Kevin A. (2013) “Conducting Simulation Studies in the R Programming Environment.” Tutorials in Quantitative Methods for Psychology, 9 (2). NIH Public Access: 43.` explained how to run Monte Carlo simulations in R, but unfortunately introduced the topic using the `for` loop strategy. So, I decided to compare the code to `SimDesign`'s. 
 
 - [The result](http://philchalmers.github.io/SimDesign/html/12-What_not_2_do.html) was that, when written in `SimDesign`'s framework, the code was not only cleaner and easier to read, manipulate, and manage, but actually ran about 2-6x faster on a single core. Oddly enough, it also demonstrated some of the pitfalls discussed by Sigal and Chalmers (2016) very nicely, and therefore serves as another good comparison between the coding approaches.
+
+# Solving Variables with Monte Carlo Simulation Experiments
+
+Examples using the Probabilistic Bisection Algorithm with Bolstering and Interpolations (ProBABLI) approach via `SimSolve()` to estimate, for example, sample sizes required to achieve specific power and effect sizes (power planning). 
+
+- Independent samples $t$-test example to solve sample size and Cohen's $d$
+- Multilevel modeling example with the `simr` package
+- Mediation sample size planning
+- Structural equation modeling/confirmatory factor analysis example for power analysis
+- Logistic regression (inspired by Greg Snow's CV answer)
+- Ordinal logistic regression (inspired by Greg Snow's CV answer)
+
