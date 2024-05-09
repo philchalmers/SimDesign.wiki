@@ -42,10 +42,10 @@ Structural Equation Modeling, 6, 1-31*
 
 Examples using the Probabilistic Bisection Algorithm with Bolstering and Interpolations (ProBABLI) approach via `SimSolve()` to estimate, for example, sample sizes required to achieve specific power and effect sizes (power planning). 
 
-- Independent samples $t$-test example to solve sample size and Cohen's $d$
-- Multilevel modeling example with the `simr` package
-- Mediation sample size planning
-- Structural equation modeling/confirmatory factor analysis example for power analysis
-- Logistic regression (inspired by Greg Snow's CV answer)
-- Ordinal logistic regression (inspired by Greg Snow's CV answer)
+- [Independent samples $t$-test example to solve sample size and Cohen's $d$](http://philchalmers.github.io/SimDesign/html/SimSolve_ttests.html)
+- [Multilevel modeling example with the `simr` package](http://philchalmers.github.io/SimDesign/html/SimSolve_simr.html)
+- [Mediation sample size planning](http://philchalmers.github.io/SimDesign/html/SimSolve_mediation.html)
+- [Structural equation modeling/confirmatory factor analysis example for power analysis](http://philchalmers.github.io/SimDesign/html/SimSolve_muthenmuthen2002.html) from Muthen and Muthen (2002)
+- [Logistic regression](http://philchalmers.github.io/SimDesign/html/SimSolve_logistic.html) (inspired by Greg Snow's CV answer)
+- [Ordinal logistic regression](http://philchalmers.github.io/SimDesign/html/SimSolve_ordlogistic.html) (inspired by Greg Snow's CV answer)
 
