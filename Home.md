@@ -19,6 +19,8 @@ If you are interested in a more in-depth description of the package and its use 
 - [Calling External Binary Programs](http://philchalmers.github.io/SimDesign/html/14-Calling_external_programs.html) - Example demonstrating how to utilize Mplus within the `SimDesign` framework using both single and multi-core estimation strategies. 
 - [Simulation Analyses Using Compiled Stan MCMC Code](http://philchalmers.github.io/SimDesign/html/15-Using_precompiled_binaries.html) - Example using [Stan's](https://mc-stan.org/) Hamiltonian MCMC to demonstrate how to use multiple compiled Stan files in a Monte Carlo simulation (executed using parallel processing).
 - [Fractional Factorial Designs](http://philchalmers.github.io/SimDesign/html/16-Fractional_factorial_detection.html) - Example demonstrating how to detect/screen factors that may influence a given outcome variable using fractional factorial designs instead of fully-crossed designs.  
+- [Comparing estimators when the data contain outliers](http://philchalmers.github.io/SimDesign/html/17-Comparing_robust_estimators.html)
+- [Long simulations: seeds, checkpoints, and adding replications](http://philchalmers.github.io/SimDesign/html/18-Long_simulations.html)
 
 ## Into the wild
 
